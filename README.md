@@ -1,16 +1,90 @@
-## Hi there 👋
+<h1 align="center">Davide Pruscini</h1>
 
-<!--
-**prushh/prushh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <strong>Cloud Software Engineer</strong> in Bologna<br>
+  I turn requirements into cloud services that are built, tested and released automatically.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="mailto:davide.pruscini+github@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/davide-pruscini"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 The path so far
+
+```mermaid
+flowchart LR
+    A["2022<br/>Intern<br/>Kopjra"] --> B["2023<br/>Software Engineer<br/>Kopjra"] --> C["2025<br/>Cloud Software Engineer<br/>Sense Reply"]
+    style C fill:#b25e09,color:#ffffff,stroke:#b25e09
+```
+
+### ⚡ Right now
+
+At Sense Reply, on energy sector projects:
+
+- 📡 **Software RTUs for grid operators.** Modular Java services that talk to operators over IEC 60870-5-104, DNP3 and ICCP, built on licensed protocol libraries with custom logic for each market, and deployed as containers on Kubernetes in several countries.
+- 🔌 **Market adapters.** Node.js and TypeScript services on AWS that connect telemetry and dispatch to electricity market operators.
+- 🧭 **From requirements to release.** Requirements for each country, work planned as epics and stories, and the team coordinated through release.
+- 🚢 **Build and delivery.** Bamboo and CodeBuild pipelines, with infrastructure managed in Terraform, and test tooling for QA with simulated protocol masters and local AWS emulation.
+- 🧰 **Internal tooling.** A usage quota system for Amazon Bedrock (CDK, Lambda, DynamoDB, React).
+
+### 🛠️ Toolbox
+
+<p align="center"><b>Cloud and infrastructure</b></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,gcp,terraform,ansible&theme=dark&perline=10">
+    <img alt="AWS, Google Cloud, Terraform, Ansible" src="https://skillicons.dev/icons?i=aws,gcp,terraform,ansible&theme=light&perline=10">
+  </picture>
+</p>
+
+<p align="center"><b>Containers and delivery</b></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,githubactions&theme=dark&perline=10">
+    <img alt="Docker, Kubernetes, GitHub Actions" src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions&theme=light&perline=10">
+  </picture>
+</p>
+<p align="center">
+  <img alt="Bamboo" src="https://img.shields.io/badge/Bamboo-0052CC?style=flat-square&logo=bamboo&logoColor=white">
+  <img alt="CircleCI" src="https://img.shields.io/badge/CircleCI-343434?style=flat-square&logo=circleci&logoColor=white">
+  <img alt="Knative" src="https://img.shields.io/badge/Knative-0865AD?style=flat-square&logo=knative&logoColor=white">
+</p>
+
+<p align="center"><b>Languages and data</b></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nodejs,py,java,cpp,bash,react,postgres,elasticsearch&theme=dark&perline=10">
+    <img alt="TypeScript, Node.js, Python, Java, C++, Bash, React, PostgreSQL, Elasticsearch" src="https://skillicons.dev/icons?i=ts,nodejs,py,java,cpp,bash,react,postgres,elasticsearch&theme=light&perline=10">
+  </picture>
+</p>
+
+<p align="center"><b>Tools, testing and monitoring</b></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,git,github,bitbucket&theme=dark&perline=10">
+    <img alt="VS Code, Git, GitHub, Bitbucket" src="https://skillicons.dev/icons?i=vscode,git,github,bitbucket&theme=light&perline=10">
+  </picture>
+</p>
+<p align="center">
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white">
+  <img alt="Confluence" src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white">
+  <img alt="Cucumber" src="https://img.shields.io/badge/Cucumber-00A818?style=flat-square&logo=cucumber&logoColor=white">
+  <img alt="Bruno" src="https://img.shields.io/badge/Bruno-F4AA41?style=flat-square&logo=bruno&logoColor=white">
+  <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white">
+  <img alt="Splunk" src="https://img.shields.io/badge/Splunk-65A637?style=flat-square&logo=splunk&logoColor=white">
+</p>
+
+<details>
+<summary>🎓 Education</summary>
+
+- **MSc in Computer Science**, University of Bologna, 2020 to 2024, 110/110 cum laude.
+  Thesis: *Exploring the Effectiveness of AWS Lambda and Knative in a Serverless Web Crawler: A Comparative Study*, written with Kopjra.
+  [Read the PDF](https://github.com/prushh/master-thesis/releases/download/submitted/pruscini-davide-master-thesis.pdf) | [University archive](https://amslaurea.unibo.it/id/eprint/30888) | [Repository](https://github.com/prushh/master-thesis)
+- **BSc in Computer Science**, University of Perugia, 2017 to 2020, 110/110 cum laude.
+  Thesis (in Italian): *Uso di Computer Quantistici per lo studio di sistemi elementari*.
+  [Read the PDF](https://github.com/prushh/tesi-laurea-triennale/releases/download/consegna/pruscini-davide-tesi-triennale.pdf) | [Repository](https://github.com/prushh/tesi-laurea-triennale)
+
+</details>
