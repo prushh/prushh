@@ -14,11 +14,12 @@
 
 ### 🚀 The path so far
 
-```mermaid
-flowchart LR
-    A["2022<br/>Intern<br/>Kopjra"] --> B["2023<br/>Software Engineer<br/>Kopjra"] --> C["2025<br/>Cloud Software Engineer<br/>Sense Reply"]
-    style C fill:#b25e09,color:#ffffff,stroke:#b25e09
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/career-path-dark.svg">
+    <img alt="Career path: 2022 Intern at Kopjra, 2023 Software Engineer at Kopjra, 2025 Cloud Software Engineer at Sense Reply" src="images/career-path.svg" width="760">
+  </picture>
+</p>
 
 ### ⚡ Right now
 
@@ -35,7 +36,7 @@ At Sense Reply, on energy sector projects:
 <p align="center"><b>Cloud and infrastructure</b></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,gcp,terraform,ansible&theme=dark&perline=10">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cgcp%2Cterraform%2Cansible&theme=dark&perline=10">
     <img alt="AWS, Google Cloud, Terraform, Ansible" src="https://skillicons.dev/icons?i=aws,gcp,terraform,ansible&theme=light&perline=10">
   </picture>
 </p>
@@ -43,7 +44,7 @@ At Sense Reply, on energy sector projects:
 <p align="center"><b>Containers and delivery</b></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,githubactions&theme=dark&perline=10">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Cgithubactions&theme=dark&perline=10">
     <img alt="Docker, Kubernetes, GitHub Actions" src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions&theme=light&perline=10">
   </picture>
 </p>
@@ -56,7 +57,7 @@ At Sense Reply, on energy sector projects:
 <p align="center"><b>Languages and data</b></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nodejs,py,java,cpp,bash,react,postgres,elasticsearch&theme=dark&perline=10">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnodejs%2Cpy%2Cjava%2Ccpp%2Cbash%2Creact%2Cpostgres%2Celasticsearch&theme=dark&perline=10">
     <img alt="TypeScript, Node.js, Python, Java, C++, Bash, React, PostgreSQL, Elasticsearch" src="https://skillicons.dev/icons?i=ts,nodejs,py,java,cpp,bash,react,postgres,elasticsearch&theme=light&perline=10">
   </picture>
 </p>
@@ -64,7 +65,7 @@ At Sense Reply, on energy sector projects:
 <p align="center"><b>Tools, testing and monitoring</b></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,git,github,bitbucket&theme=dark&perline=10">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode%2Cgit%2Cgithub%2Cbitbucket&theme=dark&perline=10">
     <img alt="VS Code, Git, GitHub, Bitbucket" src="https://skillicons.dev/icons?i=vscode,git,github,bitbucket&theme=light&perline=10">
   </picture>
 </p>
